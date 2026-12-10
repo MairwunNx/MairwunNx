@@ -45,7 +45,8 @@ LIBERATION = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 MENLO = (("/System/Library/Fonts/Menlo.ttc", 0), ("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf", 0))
 F_DESC = font(13, ("/System/Library/Fonts/Helvetica.ttc", 0), (LIBERATION, 0))
 F_MONO, F_STARS = font(10, *MENLO), font(11, *MENLO)
-# The viewer's fonts differ from the measuring ones, so text gets some room.
+# The viewer's sans fonts differ from the measuring ones, so that text gets some room.
+# Monospace fonts share one advance width: tags need no slack and sit centred in their pills.
 SLACK = 1.08
 
 
@@ -146,7 +147,7 @@ def layout(project, languages, lang, w):
     inner = w - 2 * PAD
     return dict(
         desc=wrap(project["description"][lang], inner),
-        tags=flow(project["tags"], inner, lambda t: text_width(F_MONO, t) + 16, TAG_GAP),
+        tags=flow(project["tags"], inner, lambda t: F_MONO.getlength(t) + 16, TAG_GAP),
         legend=flow([x for x in languages if x[1] >= 1], inner,
                     lambda x: text_width(F_MONO, f"{x[0]} {x[1]:.0f}%") + 14, 14),
     )
@@ -194,7 +195,7 @@ def tags(rows, y, t):
     for row in rows:
         for x, tag, tw in row:
             out.append(f'<rect x="{PAD + x:.1f}" y="{y}" width="{tw:.1f}" height="{TAG_H}" rx="10" fill="{t["tag_background"]}" fill-opacity="{t["tag_background_opacity"]}"/>')
-            out.append(f'<text x="{PAD + x + 8:.1f}" y="{y + 13.5}" font-family="{MONO}" font-size="10" fill="{t["tag"]}">{e(tag)}</text>')
+            out.append(f'<text x="{PAD + x + tw / 2:.1f}" y="{y + 13.5}" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{t["tag"]}">{e(tag)}</text>')
         y += TAG_H + TAG_GAP
     return out
 
