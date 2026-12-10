@@ -7,12 +7,12 @@
 <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">A multimodal AI assistant for Telegram: text, voice, and</text>
 <text x="18" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">images across five LLM providers, with memory across</text>
 <text x="18" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">sessions.</text>
-<rect x="18.0" y="105" width="81.0" height="20" rx="10" fill="#9fd65b" fill-opacity="0.12"/>
-<text x="26.0" y="118.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#c4cad1">PostgreSQL</text>
-<rect x="105.0" y="105" width="48.5" height="20" rx="10" fill="#9fd65b" fill-opacity="0.12"/>
-<text x="113.0" y="118.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#c4cad1">Redis</text>
-<rect x="159.5" y="105" width="55.0" height="20" rx="10" fill="#9fd65b" fill-opacity="0.12"/>
-<text x="167.5" y="118.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#c4cad1">Docker</text>
+<rect x="18.0" y="105" width="76.2" height="20" rx="10" fill="#9fd65b" fill-opacity="0.12"/>
+<text x="56.1" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#c4cad1">PostgreSQL</text>
+<rect x="100.2" y="105" width="46.1" height="20" rx="10" fill="#9fd65b" fill-opacity="0.12"/>
+<text x="123.2" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#c4cad1">Redis</text>
+<rect x="152.2" y="105" width="52.1" height="20" rx="10" fill="#9fd65b" fill-opacity="0.12"/>
+<text x="178.3" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#c4cad1">Docker</text>
 <line x1="18" y1="137" x2="392" y2="137" stroke="#30363d"/>
 <clipPath id="bar-xi"><rect x="18" y="149" width="374" height="6" rx="3"/></clipPath><g clip-path="url(#bar-xi)">
 <rect x="18.0" y="149" width="300.3" height="6" fill="#00add8"/>
