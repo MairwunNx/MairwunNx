@@ -74,7 +74,6 @@
           "url": "https://github.com/MairwunNx/Feature-Action-Architecture",
           "repos": ["MairwunNx/Feature-Action-Architecture"],
           "tags": ["Vertical slices", "Feature-Sliced Design", "DDD", "Functional"],
-          "languages": {"TypeScript": 100},
           "description": {
             "en": "A backend architecture with vertical slices by business domain and actions instead of service classes.",
             "ru": "Архитектура бэкенда: вертикальные срезы по бизнес-доменам и действия (actions) вместо сервисных классов.",
