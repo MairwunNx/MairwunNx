@@ -13,9 +13,7 @@ Deep knowledge of the JVM and the JDK (JIT, GC, JMM, JFR). Extensive expertise i
 <p align="center">
 <a href="https://allay.chat"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/allay-en-dark.svg"><img src="cards/allay-en-light.svg" width="49%" alt="Allay: An AI helper for Minecraft servers, on my own agent harness with tools, sub-agents, memory, and OpenTelemetry traces."></picture></a>
 <a href="https://github.com/MairwunNx/ctxray"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/ctxray-en-dark.svg"><img src="cards/ctxray-en-light.svg" width="49%" alt="ctxray: A debugger and test runner for agent harnesses: shows what Claude Code, Codex, and Cursor load into the model and tests it in CI."></picture></a>
-</p>
-
-<p align="center">
+<br>
 <a href="https://github.com/MairwunNx/minecraft-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/mcp-en-dark.svg"><img src="cards/mcp-en-light.svg" width="49%" alt="minecraft-mcp: An MCP server that lets an AI agent see and run a Minecraft server, with token-scoped permissions."></picture></a>
 <a href="https://github.com/MairwunNx/xi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/xi-en-dark.svg"><img src="cards/xi-en-light.svg" width="49%" alt="Xi: A multimodal AI assistant for Telegram: text, voice, and images across five LLM providers, with memory across sessions."></picture></a>
 </p>
@@ -41,9 +39,7 @@ Built on JVM and Android Runtime (ART) internals: garbage collection, JIT compil
 <p align="center">
 <a href="https://github.com/MairwunNx/minecraft-worldapi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/worldapi-en-dark.svg"><img src="cards/worldapi-en-light.svg" width="49%" alt="WorldAPI: A Minecraft server on HTTP, with 129 REST operations, OpenAPI, and a WebSocket event feed."></picture></a>
 <a href="https://github.com/MairwunNx/minecraft-exporter"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/exporter-en-dark.svg"><img src="cards/exporter-en-light.svg" width="49%" alt="minecraft-exporter: A Prometheus exporter that turns a Minecraft server into metrics."></picture></a>
-</p>
-
-<p align="center">
+<br>
 <a href="https://github.com/MairwunNx/minecraft-grafana"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/grafana-en-dark.svg"><img src="cards/grafana-en-light.svg" width="98.4%" alt="minecraft-grafana: A Grafana dashboard for those metrics, published on grafana.com."></picture></a>
 </p>
 
@@ -91,9 +87,7 @@ Some projects here are finished, some are in active development, and others are 
 <p align="center">
 <a href="https://allay.chat"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/allay-ru-dark.svg"><img src="cards/allay-ru-light.svg" width="49%" alt="Allay: ИИ-помощник для серверов Minecraft на собственном харнессе: тулы, субагенты, память и трейсинг в OpenTelemetry."></picture></a>
 <a href="https://github.com/MairwunNx/ctxray"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/ctxray-ru-dark.svg"><img src="cards/ctxray-ru-light.svg" width="49%" alt="ctxray: Дебаггер и тесты для ИИ-харнессов: показывает, что Claude Code, Codex и Cursor загружают в модель, и проверяет это в CI."></picture></a>
-</p>
-
-<p align="center">
+<br>
 <a href="https://github.com/MairwunNx/minecraft-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/mcp-ru-dark.svg"><img src="cards/mcp-ru-light.svg" width="49%" alt="minecraft-mcp: MCP-сервер, через который ИИ-агент видит Minecraft-сервер и управляет им, с правами доступа по токену."></picture></a>
 <a href="https://github.com/MairwunNx/xi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/xi-ru-dark.svg"><img src="cards/xi-ru-light.svg" width="49%" alt="Xi: Мультимодальный ИИ-ассистент для Telegram: текст, голос и изображения через пять LLM-провайдеров, память между сессиями."></picture></a>
 </p>
@@ -119,9 +113,7 @@ Some projects here are finished, some are in active development, and others are 
 <p align="center">
 <a href="https://github.com/MairwunNx/minecraft-worldapi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/worldapi-ru-dark.svg"><img src="cards/worldapi-ru-light.svg" width="49%" alt="WorldAPI: Minecraft-сервер через HTTP: 129 REST-операций, OpenAPI и WebSocket-поток событий."></picture></a>
 <a href="https://github.com/MairwunNx/minecraft-exporter"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/exporter-ru-dark.svg"><img src="cards/exporter-ru-light.svg" width="49%" alt="minecraft-exporter: Экспортер Prometheus, который превращает Minecraft-сервер в метрики."></picture></a>
-</p>
-
-<p align="center">
+<br>
 <a href="https://github.com/MairwunNx/minecraft-grafana"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/grafana-ru-dark.svg"><img src="cards/grafana-ru-light.svg" width="98.4%" alt="minecraft-grafana: Дашборд Grafana для этих метрик, опубликован на grafana.com."></picture></a>
 </p>
 
@@ -145,9 +137,7 @@ Conozco a fondo la JVM y el JDK (JIT, GC, JMM, JFR). Tengo amplia experiencia re
 <p align="center">
 <a href="https://allay.chat"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/allay-es-dark.svg"><img src="cards/allay-es-light.svg" width="49%" alt="Allay: Un asistente de IA para servidores de Minecraft sobre mi propio agent harness, con herramientas, subagentes, memoria y trazas de OpenTelemetry."></picture></a>
 <a href="https://github.com/MairwunNx/ctxray"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/ctxray-es-dark.svg"><img src="cards/ctxray-es-light.svg" width="49%" alt="ctxray: Un depurador y ejecutor de pruebas para agent harnesses: muestra lo que Claude Code, Codex y Cursor cargan en el modelo y lo prueba en CI."></picture></a>
-</p>
-
-<p align="center">
+<br>
 <a href="https://github.com/MairwunNx/minecraft-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/mcp-es-dark.svg"><img src="cards/mcp-es-light.svg" width="49%" alt="minecraft-mcp: Un servidor MCP que permite a un agente de IA ver y manejar un servidor de Minecraft, con permisos por token."></picture></a>
 <a href="https://github.com/MairwunNx/xi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/xi-es-dark.svg"><img src="cards/xi-es-light.svg" width="49%" alt="Xi: Un asistente de IA multimodal para Telegram: texto, voz e imágenes a través de cinco proveedores de LLM, con memoria entre sesiones."></picture></a>
 </p>
@@ -173,9 +163,7 @@ Basada en los componentes internos de la JVM y de Android Runtime (ART): recolec
 <p align="center">
 <a href="https://github.com/MairwunNx/minecraft-worldapi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/worldapi-es-dark.svg"><img src="cards/worldapi-es-light.svg" width="49%" alt="WorldAPI: Un servidor de Minecraft sobre HTTP, con 129 operaciones REST, OpenAPI y un flujo de eventos por WebSocket."></picture></a>
 <a href="https://github.com/MairwunNx/minecraft-exporter"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/exporter-es-dark.svg"><img src="cards/exporter-es-light.svg" width="49%" alt="minecraft-exporter: Un exportador de Prometheus que convierte un servidor de Minecraft en métricas."></picture></a>
-</p>
-
-<p align="center">
+<br>
 <a href="https://github.com/MairwunNx/minecraft-grafana"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/grafana-es-dark.svg"><img src="cards/grafana-es-light.svg" width="98.4%" alt="minecraft-grafana: Un dashboard de Grafana para esas métricas, publicado en grafana.com."></picture></a>
 </p>
 

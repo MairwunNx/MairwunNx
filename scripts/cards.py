@@ -8,7 +8,7 @@ for every public repository of that organization or user, forks aside. A project
 map skips the language count: that’s for repositories GitHub can’t read yet.
 
 GitHub strips CSS from READMEs, so each card is an image: one per project, language, and colour scheme.
-Cards in one row share their row positions, so descriptions, tags, and language bars line up.
+Cards in one row share their row positions, so their language bars line up.
 A workflow runs this every night, so the numbers stay current without my help.
 """
 import functools
@@ -27,7 +27,7 @@ CARDS = readme.ROOT / "cards"
 THEME = readme.load("theme.json")
 
 WIDTH, FULL_WIDTH, PAD = 410, 830, 18
-DESC_LH, TAG_H, TAG_GAP, LEG_LH = 19, 20, 6, 16
+DESC_LH, LEG_LH = 19, 16
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"
 STAR = "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"
@@ -45,8 +45,7 @@ LIBERATION = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 MENLO = (("/System/Library/Fonts/Menlo.ttc", 0), ("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf", 0))
 F_DESC = font(13, ("/System/Library/Fonts/Helvetica.ttc", 0), (LIBERATION, 0))
 F_MONO, F_STARS = font(10, *MENLO), font(11, *MENLO)
-# The viewer's sans fonts differ from the measuring ones, so that text gets some room.
-# Monospace fonts share one advance width: tags need no slack and sit centred in their pills.
+# The viewer's fonts differ from the measuring ones, so text gets some room.
 SLACK = 1.08
 
 
@@ -111,7 +110,7 @@ def count(project):
 
 # ---------- Layout ----------
 
-Frame = namedtuple("Frame", "width y_tags y_langs height")
+Frame = namedtuple("Frame", "width y_langs height")
 
 
 def text_width(f, text):
@@ -147,18 +146,16 @@ def layout(project, languages, lang, w):
     inner = w - 2 * PAD
     return dict(
         desc=wrap(project["description"][lang], inner),
-        tags=flow(project["tags"], inner, lambda t: F_MONO.getlength(t) + 16, TAG_GAP),
         legend=flow([x for x in languages if x[1] >= 1], inner,
                     lambda x: text_width(F_MONO, f"{x[0]} {x[1]:.0f}%") + 14, 14),
     )
 
 
 def frame(layouts, w):
-    """The row's tallest description and tag block set where tags and languages start on every card in it."""
-    y_tags = PAD + 22 + max(len(l["desc"]) for l in layouts) * DESC_LH + 8
-    y_langs = y_tags + max(len(l["tags"]) * (TAG_H + TAG_GAP) for l in layouts) + 6
-    height = y_langs + 12 + 6 + max(len(l["legend"]) for l in layouts) * LEG_LH + PAD - 4
-    return Frame(w, y_tags, y_langs, height)
+    """The row's tallest description sets where the language bar starts on every card in it."""
+    y_langs = PAD + 22 + max(len(l["desc"]) for l in layouts) * DESC_LH + 10
+    height = y_langs + 6 + 6 + max(len(l["legend"]) for l in layouts) * LEG_LH + PAD - 4
+    return Frame(w, y_langs, height)
 
 
 # ---------- SVG ----------
@@ -190,22 +187,11 @@ def description(lines, t):
             for i, line in enumerate(lines)]
 
 
-def tags(rows, y, t):
-    out = []
-    for row in rows:
-        for x, tag, tw in row:
-            out.append(f'<rect x="{PAD + x:.1f}" y="{y}" width="{tw:.1f}" height="{TAG_H}" rx="10" fill="{t["tag_background"]}" fill-opacity="{t["tag_background_opacity"]}"/>')
-            out.append(f'<text x="{PAD + x + tw / 2:.1f}" y="{y + 13.5}" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{t["tag"]}">{e(tag)}</text>')
-        y += TAG_H + TAG_GAP
-    return out
-
-
 def language_bar(key, languages, w, y, t):
-    """A rule, then one bar split by share. Tiny shares keep a sliver so their colour still shows."""
+    """One bar split by share. Tiny shares keep a sliver so their colour still shows."""
     inner = w - 2 * PAD
     gaps = 2 * (len(languages) - 1)
-    out = [f'<line x1="{PAD}" y1="{y}" x2="{w - PAD}" y2="{y}" stroke="{t["rule"]}"/>']
-    y += 12
+    out = []
     out.append(f'<clipPath id="bar-{key}"><rect x="{PAD}" y="{y}" width="{inner}" height="6" rx="3"/></clipPath><g clip-path="url(#bar-{key})">')
     x = PAD
     for _, pct, color in languages:
@@ -232,9 +218,8 @@ def svg(project, numbers, l, f, t):
     return "\n".join(header(project["name"], w, f.height, t)
                      + star_count(numbers["stars"], w, t)
                      + description(l["desc"], t)
-                     + tags(l["tags"], f.y_tags, t)
                      + language_bar(project["key"], numbers["languages"], w, f.y_langs, t)
-                     + legend(l["legend"], f.y_langs + 12 + 6 + 16, t)
+                     + legend(l["legend"], f.y_langs + 6 + 16, t)
                      + ["</svg>"])
 
 

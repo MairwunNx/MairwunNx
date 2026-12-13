@@ -53,9 +53,9 @@ def category_block(category, lang):
     parts = [f"### {category['title'][lang]}"]
     if "intro" in category:
         parts.append(category["intro"][lang])
-    for row in rows(category):
-        cards = "\n".join(card(p, lang, len(row) == 1) for p in row)
-        parts.append(f'<p align="center">\n{cards}\n</p>')
+    # One paragraph per category: a paragraph per row would put GitHub's paragraph margin between rows.
+    cards = "\n<br>\n".join("\n".join(card(p, lang, len(row) == 1) for p in row) for row in rows(category))
+    parts.append(f'<p align="center">\n{cards}\n</p>')
     return "\n\n".join(parts)
 
 
