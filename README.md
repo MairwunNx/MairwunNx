@@ -27,8 +27,6 @@ Deep knowledge of the JVM and the JDK (JIT, GC, JMM, JFR). Extensive expertise i
 
 ### Systems programming and reverse engineering
 
-Built on JVM and Android Runtime (ART) internals: garbage collection, JIT compilation, and profiling with Java Flight Recorder.
-
 <p align="center">
 <a href="https://ancaria.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/ancaria-en-dark.svg"><img src="cards/ancaria-en-light.svg" width="49%" alt="ancaria: A mod loader for Sacred Gold (2004), with hooks only in memory and a Rust bridge to the JVM."></picture></a>
 <a href="https://github.com/bytekodex"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/bytekodex-en-dark.svg"><img src="cards/bytekodex-en-light.svg" width="49%" alt="Bytekodex: A Rust engine that renders JVM bytecode as images, behind a bot that compiles code in a sandbox."></picture></a>
@@ -101,8 +99,6 @@ Some projects here are finished, some are in active development, and others are 
 
 ### Системное программирование и реверс-инжиниринг
 
-Опираюсь на знание внутреннего устройства JVM и Android Runtime (ART): сборки мусора, JIT-компиляции, профилирования через Java Flight Recorder.
-
 <p align="center">
 <a href="https://ancaria.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/ancaria-ru-dark.svg"><img src="cards/ancaria-ru-light.svg" width="49%" alt="ancaria: Модлоадер для Sacred Gold (2004): хуки только в памяти и мост на Rust до JVM."></picture></a>
 <a href="https://github.com/bytekodex"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/bytekodex-ru-dark.svg"><img src="cards/bytekodex-ru-light.svg" width="49%" alt="Bytekodex: Движок на Rust, который рисует байткод JVM, и бот, который компилирует код в песочнице."></picture></a>
@@ -150,8 +146,6 @@ Conozco a fondo la JVM y el JDK (JIT, GC, JMM, JFR). Tengo amplia experiencia re
 </p>
 
 ### Programación de sistemas e ingeniería inversa
-
-Basada en los componentes internos de la JVM y de Android Runtime (ART): recolección de basura, compilación JIT y perfilado con Java Flight Recorder.
 
 <p align="center">
 <a href="https://ancaria.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/ancaria-es-dark.svg"><img src="cards/ancaria-es-light.svg" width="49%" alt="ancaria: Un cargador de mods para Sacred Gold (2004), con hooks solo en memoria y un puente en Rust hacia la JVM."></picture></a>

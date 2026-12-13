@@ -88,11 +88,6 @@
         "ru": "Системное программирование и реверс-инжиниринг",
         "es": "Programación de sistemas e ingeniería inversa"
       },
-      "intro": {
-        "en": "Built on JVM and Android Runtime (ART) internals: garbage collection, JIT compilation, and profiling with Java Flight Recorder.",
-        "ru": "Опираюсь на знание внутреннего устройства JVM и Android Runtime (ART): сборки мусора, JIT-компиляции, профилирования через Java Flight Recorder.",
-        "es": "Basada en los componentes internos de la JVM y de Android Runtime (ART): recolección de basura, compilación JIT y perfilado con Java Flight Recorder."
-      },
       "projects": [
         {
           "key": "ancaria",
