@@ -5,7 +5,7 @@
       "projects": [
         {
           "key": "allay",
-          "name": "Allay",
+          "name": "allay",
           "url": "https://allay.chat",
           "repos": ["allay-ai/*"],
           "tags": ["Mastra", "Bun", "OpenRouter", "OpenTelemetry", "Docker"],
@@ -41,7 +41,7 @@
         },
         {
           "key": "xi",
-          "name": "Xi",
+          "name": "xi",
           "url": "https://github.com/MairwunNx/xi",
           "repos": ["MairwunNx/xi", "MairwunNx/xi-frontend"],
           "tags": ["PostgreSQL", "Redis", "Docker"],
@@ -58,7 +58,7 @@
       "projects": [
         {
           "key": "capsa",
-          "name": "Capsa",
+          "name": "capsa",
           "url": "https://github.com/MairwunNx/Capsa",
           "repos": ["MairwunNx/Capsa"],
           "tags": ["Coroutines", "Compose Multiplatform", "State management"],
@@ -70,7 +70,7 @@
         },
         {
           "key": "faa",
-          "name": "Feature-Action Architecture",
+          "name": "feature-action-architecture",
           "url": "https://github.com/MairwunNx/Feature-Action-Architecture",
           "repos": ["MairwunNx/Feature-Action-Architecture"],
           "tags": ["Vertical slices", "Feature-Sliced Design", "DDD", "Functional"],
@@ -103,7 +103,7 @@
         },
         {
           "key": "bytekodex",
-          "name": "Bytekodex",
+          "name": "bytekodex",
           "url": "https://github.com/bytekodex",
           "repos": ["bytekodex/*"],
           "tags": ["C ABI", "Sandbox", "Telegram"],
@@ -124,7 +124,7 @@
       "projects": [
         {
           "key": "worldapi",
-          "name": "WorldAPI",
+          "name": "minecraft-worldapi",
           "url": "https://github.com/MairwunNx/minecraft-worldapi",
           "repos": ["MairwunNx/minecraft-worldapi"],
           "tags": ["Ktor", "OpenAPI", "WebSocket"],
